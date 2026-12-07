@@ -3,7 +3,9 @@
 Paste plain text and download a professionally formatted `.docx` file. LaTeX-style math, headings, lists, and document structure are detected automatically — with a live Word preview before you export.
 
 Everything runs in your browser. No uploads, no account, no server.
+**[Live Demo](https://text-to-word-iota.vercel.app)**
 
+![Text to Word Preview](./preview.png)
 ## Features
 
 - **One-click export** — Paste text, tweak formatting, download a Word document.
